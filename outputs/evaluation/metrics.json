@@ -1,0 +1,65 @@
+{
+  "split": "test",
+  "detector": {
+    "mAP50": 0.9947073529411764,
+    "mAP50_95": 0.861398644667137,
+    "precision": 0.994152950192758,
+    "recall": 0.9970102555357304
+  },
+  "privacy": {
+    "pii_recall_cov50": 0.9942,
+    "pii_recall_cov50_ci95_bootstrap": [
+      0.9854,
+      1.0
+    ],
+    "pii_recall_cov50_ci95_wilson": [
+      0.9791,
+      0.9984
+    ],
+    "pii_recall_strict_cov95": 0.9593,
+    "pii_recall_strict_cov95_ci95_wilson": [
+      0.9329,
+      0.9756
+    ],
+    "coverage_curve": {
+      "0.1": 0.9942,
+      "0.2": 0.9942,
+      "0.3": 0.9942,
+      "0.4": 0.9942,
+      "0.5": 0.9942,
+      "0.6": 0.9942,
+      "0.7": 0.9942,
+      "0.8": 0.9884,
+      "0.9": 0.9738,
+      "1.0": 0.7442
+    },
+    "pii_boxes_total": 344,
+    "self_ocr_leak_regions": 0,
+    "per_class_recall_cov50": {
+      "name": 1.0,
+      "id": 1.0,
+      "age": 0.975,
+      "date": 1.0,
+      "time": 1.0
+    },
+    "note": "Fuga ADVERSARIAL (OCR independiente) en adversarial_leak.json"
+  },
+  "clinical_utility": {
+    "background_ssim_outside_pii": 0.97926,
+    "background_ssim_ci95": [
+      0.97797,
+      0.98046
+    ],
+    "over_redaction_decomposed": {
+      "total_regions_outside_gt": 197,
+      "unlabeled_pii_captured": 122,
+      "clinical_erased_ERROR": 1,
+      "clinical_error_rate": 0.00291
+    }
+  },
+  "config": {
+    "method": "blackbox",
+    "n_images": 80,
+    "bootstrap_reps": 2000
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "weights": "densenet121-res224-all",
+  "n_images": 80,
+  "mean_abs_delta_prob": 0.029117,
+  "max_abs_delta_prob": 0.311919,
+  "mean_pathology_corr_orig_vs_anon": 0.96006,
+  "pct_images_top_pathology_changed": 15.0,
+  "mean_binary_label_agreement": 0.93681,
+  "per_pathology_mean_abs_delta": {
+    "Atelectasis": 0.0172,
+    "Consolidation": 0.01538,
+    "Infiltration": 0.02465,
+    "Pneumothorax": 0.02194,
+    "Edema": 0.04258,
+    "Emphysema": 0.01053,
+    "Fibrosis": 0.0616,
+    "Effusion": 0.03107,
+    "Pneumonia": 0.02862,
+    "Pleural_Thickening": 0.05782,
+    "Cardiomegaly": 0.01702,
+    "Nodule": 0.03405,
+    "Mass": 0.03926,
+    "Hernia": 0.01591,
+    "Lung Lesion": 0.04249,
+    "Fracture": 0.02273,
+    "Lung Opacity": 0.0196,
+    "Enlarged Cardiomediastinum": 0.02165
+  }
+}

@@ -1,0 +1,14 @@
+# split=por IMAGEN (dicom_id no mapea subject_id; ver limitacion) | seed=42
+# 'path' se regenera con la ruta absoluta local al ejecutar prepare_dataset.py
+path: .
+train: images/train
+val: images/val
+test: images/test
+
+nc: 5
+names:
+  0: name
+  1: id
+  2: age
+  3: date
+  4: time

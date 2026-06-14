@@ -1,0 +1,42 @@
+{
+  "n_images": 80,
+  "configs": {
+    "ocr_redact_all": {
+      "pii_recall_cov50": 0.7878,
+      "pii_recall_strict_cov95": 0.6395,
+      "clinical_erased_rate": 0.9464,
+      "background_ssim": 0.97618
+    },
+    "ocr_whitelist": {
+      "pii_recall_cov50": 0.7878,
+      "pii_recall_strict_cov95": 0.6395,
+      "clinical_erased_rate": 0.0357,
+      "background_ssim": 0.97964
+    },
+    "yolo_only": {
+      "pii_recall_cov50": 0.9942,
+      "pii_recall_strict_cov95": 0.936,
+      "clinical_erased_rate": 0.0,
+      "background_ssim": 0.991
+    },
+    "yolo_safetynet": {
+      "pii_recall_cov50": 0.9942,
+      "pii_recall_strict_cov95": 0.9593,
+      "clinical_erased_rate": 0.9464,
+      "background_ssim": 0.97578
+    },
+    "full": {
+      "pii_recall_cov50": 0.9942,
+      "pii_recall_strict_cov95": 0.9593,
+      "clinical_erased_rate": 0.0357,
+      "background_ssim": 0.97926
+    }
+  },
+  "legend": {
+    "ocr_redact_all": "OCR, oculta todo texto (sin whitelist)",
+    "ocr_whitelist": "OCR + decision con whitelist",
+    "yolo_only": "Detector solo",
+    "yolo_safetynet": "Detector + red de seguridad (sin whitelist)",
+    "full": "Pipeline completo (detector + safety-net + whitelist)"
+  }
+}

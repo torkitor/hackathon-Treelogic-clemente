@@ -1,0 +1,38 @@
+{
+  "attackers": [
+    "easyocr_strong",
+    "trocr"
+  ],
+  "leak_threshold_char_recall": 0.3,
+  "n_images": 80,
+  "by_method": {
+    "blackbox": {
+      "pii_boxes_evaluated": 340,
+      "mean_char_recovery": 0.0123,
+      "max_char_recovery": 1.0,
+      "boxes_with_leak": 6,
+      "leak_rate": 0.0176
+    },
+    "blur": {
+      "pii_boxes_evaluated": 340,
+      "mean_char_recovery": 0.0524,
+      "max_char_recovery": 1.0,
+      "boxes_with_leak": 8,
+      "leak_rate": 0.0235
+    },
+    "pixelate": {
+      "pii_boxes_evaluated": 340,
+      "mean_char_recovery": 0.0571,
+      "max_char_recovery": 1.0,
+      "boxes_with_leak": 11,
+      "leak_rate": 0.0324
+    },
+    "inpaint": {
+      "pii_boxes_evaluated": 340,
+      "mean_char_recovery": 0.0507,
+      "max_char_recovery": 1.0,
+      "boxes_with_leak": 20,
+      "leak_rate": 0.0588
+    }
+  }
+}

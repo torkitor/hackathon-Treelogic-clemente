@@ -1,0 +1,30 @@
+# DeID-Rx — dependencias FIJADAS (reproducibilidad).
+# Entorno de referencia: Python 3.13.5, CUDA 12.8, NVIDIA RTX 5080 Laptop GPU.
+#
+# IMPORTANTE (GPU): instala primero torch/torchvision con CUDA desde el indice
+# oficial de PyTorch (las ruedas +cu128 no estan en PyPI):
+#   pip install torch==2.10.0 torchvision==0.25.0 --index-url https://download.pytorch.org/whl/cu128
+# y luego:  pip install -r requirements.txt
+# (Sin GPU funciona en CPU; el pipeline detecta y usa CPU automaticamente.)
+
+# --- nucleo del pipeline ---
+ultralytics==8.4.67        # detector YOLO (deteccion + tipificacion de PII)
+easyocr==1.7.2             # OCR del pipeline (GPU, sin binarios de sistema)
+opencv-python==4.12.0.88   # procesamiento de imagen / ocultacion
+numpy==2.2.6
+Pillow==12.0.0
+scikit-image==0.26.0       # SSIM (utilidad clinica)
+
+# --- evaluacion research-grade ---
+transformers==5.3.0        # TrOCR: atacante OCR INDEPENDIENTE (leak-test no circular)
+torchxrayvision==1.4.0     # clasificador CheXpert (utilidad downstream)
+python-Levenshtein==0.27.3 # fuga a nivel de caracter (edit distance)
+scipy==1.15.3
+
+# --- demo interactiva y memoria ---
+gradio>=5.0                # demo web (demo/app.py)
+matplotlib>=3.8            # figuras de resultados
+reportlab>=4.0            # generacion del PDF de la memoria (report/build_pdf.py)
+markdown>=3.5
+
+# torch==2.10.0  torchvision==0.25.0  (instalar via indice CUDA, ver arriba)
